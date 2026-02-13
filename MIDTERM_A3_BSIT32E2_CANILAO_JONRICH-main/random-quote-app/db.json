@@ -1,0 +1,22 @@
+{
+  "quotes": [
+    {
+      "id": "1",
+      "text": "Code is like humor. When you have to explain it, it's bad.",
+      "author": "Cory House",
+      "category": "funny"
+    },
+    {
+      "id": "2108",
+      "text": "Kung ang sand ay buhangin, pwede bang ikaw ay maging akin",
+      "author": "MasterGa",
+      "category": "sweet"
+    },
+    {
+      "id": "49b5",
+      "text": "Sa bawat tibok ng puso ko, pangalan mo ang awit na hindi kailanman nagwawala.",
+      "author": "MasterGa",
+      "category": "sweet"
+    }
+  ]
+}
